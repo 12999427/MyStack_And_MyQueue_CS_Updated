@@ -1,0 +1,11 @@
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\bin\Debug\net10.0\MyStackLib.deps.json
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\bin\Debug\net10.0\MyStackLib.dll
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\bin\Debug\net10.0\MyStackLib.pdb
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\obj\Debug\net10.0\MyStackLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\obj\Debug\net10.0\MyStackLib.AssemblyInfoInputs.cache
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\obj\Debug\net10.0\MyStackLib.AssemblyInfo.cs
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\obj\Debug\net10.0\MyStackLib.csproj.CoreCompileInputs.cache
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\obj\Debug\net10.0\MyStackLib.dll
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\obj\Debug\net10.0\refint\MyStackLib.dll
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\obj\Debug\net10.0\MyStackLib.pdb
+C:\Users\SOR\source\repos\MyStackLib\MyStackLib\obj\Debug\net10.0\ref\MyStackLib.dll
